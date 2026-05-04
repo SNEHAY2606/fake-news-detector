@@ -1,14 +1,14 @@
-# 🔍 FakeScope AI — Fake News Generator & Detector
+FakeScope AI — Fake News Generator & Detector
 
 A dual-mode Streamlit application that both **generates** fake-news-style articles (using GPT-2) and **detects** whether a given news article is real or fake (using a fine-tuned DistilBERT model).
 
 Built as part of an IBM internship on Generative AI at Shri Vaishnav Institute of Information Technology, Indore.
 
-> ⚠️ **Ethical Notice**: The generator is built purely for research and awareness. Understanding how fake news is fabricated helps in building better detectors and educating readers.
+**Ethical Notice**: The generator is built purely for research and awareness. Understanding how fake news is fabricated helps in building better detectors and educating readers.
 
 ---
 
-## 🚀 Features
+Features
 
 | Feature | Details |
 |---|---|
@@ -49,11 +49,11 @@ streamlit run app.py
 
 > **First run**: Models are downloaded automatically from Hugging Face Hub (~500 MB for GPT-2, ~17 MB for the detector). They are cached locally after the first download.
 
----
 
-## 📁 Project Structure
 
-```
+ Project Structure
+
+
 fake-news-detector/
 ├── app.py                  # Main Streamlit application
 ├── requirements.txt
@@ -62,9 +62,7 @@ fake-news-detector/
     ├── __init__.py
     ├── generator.py        # GPT-2 based fake article generator
     └── detector.py         # DistilBERT based fake news classifier
-```
 
----
 
 ## 🎓 Internship Context
 
@@ -76,8 +74,4 @@ This project was developed as **Capstone Project 4** during a 10-week IBM Genera
 - Streamlit-based web app development
 - Hugging Face Transformers library
 
----
 
-## 📄 License
-
-MIT License — free to use for educational and research purposes.
